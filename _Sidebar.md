@@ -15,4 +15,6 @@
   * [Descarga de imágenes](https://github.com/SheilaOM/TFG/wiki/6.-Descarga-de-im%C3%A1genes)
 * [7. Country flag and errors file](https://github.com/SheilaOM/TFG/wiki/7.-Country-flag-and-errors-file)
   * [Bandera del país y fichero de errores](https://github.com/SheilaOM/TFG/wiki/7.-Bandera-del-pa%C3%ADs-y-fichero-de-errores)
+* [8. Obligatory and optional data](https://github.com/SheilaOM/TFG/wiki/8.-Obligatory-and-optional-data)
+  * [Datos obligatorios y opcionales](https://github.com/SheilaOM/TFG/wiki/8.-Datos-obligatorios-y-opcionales)
 
