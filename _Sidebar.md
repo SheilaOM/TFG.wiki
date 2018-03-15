@@ -11,7 +11,7 @@
   * [Google Sheets API y lectura de hojas de cálculo](https://github.com/SheilaOM/TFG/wiki/4.-Google-Sheets-API-y-lectura-de-hojas-de-c%C3%A1lculo)
 * [5. Data processing of the participants](https://github.com/SheilaOM/TFG/wiki/5.-Data-processing-of-the-participants)
   * [Tratamiento de datos de los participantes](https://github.com/SheilaOM/TFG/wiki/5.-Tratamiento-de-datos-de-los-participantes)
-* [6. Download of images]()
+* [6. Images download](https://github.com/SheilaOM/TFG/wiki/6.-Images-download)
   * [Descarga de imágenes](https://github.com/SheilaOM/TFG/wiki/6.-Descarga-de-im%C3%A1genes)
 * [7. Country flag and errors file]()
   * [Bandera del país y fichero de errores](https://github.com/SheilaOM/TFG/wiki/7.-Bandera-del-pa%C3%ADs-y-fichero-de-errores)
