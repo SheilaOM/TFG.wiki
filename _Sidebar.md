@@ -13,6 +13,6 @@
   * [Tratamiento de datos de los participantes](https://github.com/SheilaOM/TFG/wiki/5.-Tratamiento-de-datos-de-los-participantes)
 * [6. Images download](https://github.com/SheilaOM/TFG/wiki/6.-Images-download)
   * [Descarga de imágenes](https://github.com/SheilaOM/TFG/wiki/6.-Descarga-de-im%C3%A1genes)
-* [7. Country flag and errors file]()
+* [7. Country flag and errors file](https://github.com/SheilaOM/TFG/wiki/7.-Country-flag-and-errors-file)
   * [Bandera del país y fichero de errores](https://github.com/SheilaOM/TFG/wiki/7.-Bandera-del-pa%C3%ADs-y-fichero-de-errores)
 
