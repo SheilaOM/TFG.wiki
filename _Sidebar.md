@@ -17,4 +17,5 @@
   * [Bandera del país y fichero de errores](https://github.com/SheilaOM/TFG/wiki/7.-Bandera-del-pa%C3%ADs-y-fichero-de-errores)
 * [8. Obligatory and optional data](https://github.com/SheilaOM/TFG/wiki/8.-Obligatory-and-optional-data)
   * [Datos obligatorios y opcionales](https://github.com/SheilaOM/TFG/wiki/8.-Datos-obligatorios-y-opcionales)
-
+* [9. Field statistics graphs](https://github.com/SheilaOM/TFG/wiki/9.-Field-statistics-graphs)
+  * [Gráficos de estadísticas de campos](https://github.com/SheilaOM/TFG/wiki/9.-Gr%C3%A1ficos-de-estad%C3%ADsticas-de-campos)
